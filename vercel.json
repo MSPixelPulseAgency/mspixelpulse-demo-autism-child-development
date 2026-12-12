@@ -1,7 +1,31 @@
 {
-  "rewrites": [
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "mspixelpulse-demo-autism-child-deve.vercel.app"
+        }
+      ],
+      "destination": "https://autism.mspixelpulse.com/:path*",
+      "permanent": true
+    }
+  ],
+  "headers": [
     {
       "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/((?!sitemap\\.xml$).*)",
       "destination": "/index.html"
     }
   ]
