@@ -34,7 +34,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="footer-bottom">
-        <span>© 2026 MSPixelPulse concept site.</span>
+        <span>© 2026 Concept website by <a className="footer-credit" href="https://mspixelpulse.com/projects/brightpath-autism-child-development">MSPixelPulse</a>. <a className="footer-credit" href="https://mspixelpulse.com/free-website-demo?industry=child-development&utm_source=demo&utm_medium=referral&utm_campaign=autism-demo">Request a free website demo</a></span>
         <span>Ontario-focused, accessible, resource-forward layout.</span>
       </div>
     </footer>
