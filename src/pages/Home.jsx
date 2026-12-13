@@ -57,6 +57,7 @@ export default function Home() {
       </section>
 
       <AnimatedSection className="trust-strip">
+        <h2 className="visually-hidden">What families can expect</h2>
         {trustItems.map(([label, Icon]) => <IconCard key={label} icon={Icon} title={label} />)}
       </AnimatedSection>
 
